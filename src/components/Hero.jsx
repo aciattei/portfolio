@@ -1,5 +1,5 @@
-import { hero, linkWhatsApp } from '../data/content'
-import { Icon, WhatsAppIcon } from './Icons'
+import { hero, linkEmail } from '../data/content'
+import { Icon } from './Icons'
 import ImagePlaceholder from './ImagePlaceholder'
 
 export default function Hero() {
@@ -26,8 +26,8 @@ export default function Hero() {
         <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-slate-300 sm:text-xl">{hero.subtitulo}</p>
 
         <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
-          <a href={linkWhatsApp()} target="_blank" rel="noopener noreferrer" className="btn-primary w-full px-8 py-4 text-lg sm:w-auto">
-            <WhatsAppIcon className="h-5 w-5" />
+          <a href={linkEmail()} className="btn-primary w-full px-8 py-4 text-lg sm:w-auto">
+            <Icon name="mail" className="h-5 w-5" />
             {hero.ctaPrincipal}
           </a>
           <a href="#servicos" className="btn-ghost w-full px-8 py-4 text-lg sm:w-auto">
