@@ -1,4 +1,4 @@
-import { servicos, linkWhatsApp } from '../data/content'
+import { servicos, linkEmail } from '../data/content'
 import { Icon } from './Icons'
 import Reveal from './Reveal'
 
@@ -22,9 +22,7 @@ export default function Services() {
                 <h3 className="mt-5 text-xl">{s.titulo}</h3>
                 <p className="mt-3 flex-1 leading-relaxed">{s.descricao}</p>
                 <a
-                  href={linkWhatsApp(`Olá! Gostaria de um orçamento para: ${s.titulo}.`)}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href={linkEmail(`Orçamento: ${s.titulo}`, `Olá! Gostaria de um orçamento para: ${s.titulo}.`)}
                   className="btn-secondary mt-6 self-start !px-5 !py-2.5 text-sm"
                   aria-label={`${servicos.cta} — ${s.titulo}`}
                 >
