@@ -1,4 +1,4 @@
-import { diferenciais, linkWhatsApp } from '../data/content'
+import { diferenciais, linkEmail } from '../data/content'
 import { Icon } from './Icons'
 import Reveal from './Reveal'
 
@@ -44,7 +44,7 @@ export default function Differentials() {
         </ul>
 
         <Reveal className="mt-12 text-center">
-          <a href={linkWhatsApp('Olá! Gostaria de solicitar um orçamento.')} target="_blank" rel="noopener noreferrer" className="btn-secondary">
+          <a href={linkEmail('Solicitação de orçamento', 'Olá! Gostaria de solicitar um orçamento.')} className="btn-secondary">
             Solicite um orçamento
           </a>
         </Reveal>
