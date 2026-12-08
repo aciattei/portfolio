@@ -6,7 +6,7 @@ import Differentials from './components/Differentials'
 import Testimonials from './components/Testimonials'
 import FinalCTA from './components/FinalCTA'
 import Footer from './components/Footer'
-import WhatsAppFloat from './components/WhatsAppFloat'
+import EmailFloat from './components/EmailFloat'
 
 export default function App() {
   return (
@@ -21,7 +21,7 @@ export default function App() {
         <FinalCTA />
       </main>
       <Footer />
-      <WhatsAppFloat />
+      <EmailFloat />
     </>
   )
 }
