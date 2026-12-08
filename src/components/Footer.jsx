@@ -1,4 +1,4 @@
-import { contato, navegacao, linkWhatsApp } from '../data/content'
+import { contato, navegacao } from '../data/content'
 
 export default function Footer() {
   const ano = new Date().getFullYear()
@@ -30,11 +30,6 @@ export default function Footer() {
         <div>
           <p className="text-sm font-bold uppercase tracking-widest text-secondary">Contato</p>
           <address className="mt-4 space-y-2 not-italic text-slate-300">
-            <p>
-              <a href={linkWhatsApp()} target="_blank" rel="noopener noreferrer" className="hover:text-primary-light">
-                Contato
-              </a>
-            </p>
             <p>
               <a href={`mailto:${contato.email}`} className="hover:text-primary-light">{contato.email}</a>
             </p>
