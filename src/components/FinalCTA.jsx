@@ -1,5 +1,5 @@
-import { contato, ctaFinal, linkWhatsApp } from '../data/content'
-import { Icon, WhatsAppIcon } from './Icons'
+import { contato, ctaFinal, linkEmail } from '../data/content'
+import { Icon } from './Icons'
 import Reveal from './Reveal'
 
 export default function FinalCTA() {
@@ -13,22 +13,14 @@ export default function FinalCTA() {
         <p className="mx-auto mt-6 max-w-2xl text-lg text-white">{ctaFinal.texto}</p>
 
         <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
-          <a href={linkWhatsApp()} target="_blank" rel="noopener noreferrer" className="btn w-full bg-ink-950 px-8 py-4 text-lg text-white hover:bg-ink-800 sm:w-auto">
+          <a href={linkEmail()} className="btn w-full bg-ink-950 px-8 py-4 text-lg text-white hover:bg-ink-800 sm:w-auto">
             {ctaFinal.ctaPrincipal}
           </a>
-          <a href={linkWhatsApp()} target="_blank" rel="noopener noreferrer" className="btn w-full bg-white px-8 py-4 text-lg text-ink-950 hover:bg-slate-100 sm:w-auto">
-            <WhatsAppIcon className="h-5 w-5 text-[#128C7E]" />
-            Contato
-          </a>
-        </div>
-
-        <p className="mt-6 flex items-center justify-center gap-2 text-white">
-          <Icon name="mail" className="h-5 w-5" />
-          ou escreva para{' '}
-          <a href={`mailto:${contato.email}`} className="font-bold underline underline-offset-4 hover:no-underline">
+          <a href={`mailto:${contato.email}`} className="btn w-full bg-white px-8 py-4 text-lg text-ink-950 hover:bg-slate-100 sm:w-auto">
+            <Icon name="mail" className="h-5 w-5 text-primary" />
             {contato.email}
           </a>
-        </p>
+        </div>
       </Reveal>
     </section>
   )
